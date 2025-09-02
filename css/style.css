@@ -1,0 +1,10 @@
+#box {
+  opacity: 0;
+  transform: scale(0.8);
+  margin: 0 auto;
+}
+
+.container {
+  width: 1320px;
+  margin: 0 auto;
+}
